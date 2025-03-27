@@ -19,9 +19,9 @@
         Use PascalCase for enum names (e.g., ColorType, DirectionType)
         Use UPPER_SNAKE_CASE for the enum values (e.g., RED, GREEN, UP, DOWN)
 
-# **Filed**
-        Use lowercase with underscores to separate words (e.g., my_class.cpp, person_manager.h)
-        Header files should match the class or module name they represent (e.g., person_manager.h for the PersonManager class)
+# **Files**
+* Use lowercase with underscores to separate words (e.g., my_class.cpp, person_manager.h)
+* Header files should match the class or module name they represent (e.g., person_manager.h for the PersonManager class)
 
 **Header Files:**
 * Should have "#pragma once" at the top of the file
