@@ -2,22 +2,16 @@
 
 **Classes**
 * Use PascalCase for class names (e.g., MyClass, PersonManager)
-        The class name should clearly describe the purpose of the class
-* Functions/Methods:
-        Use camelCase for function and method names (e.g., calculateTotal(), getData())
-* Variables:
-        Use camelCase for variable names (e.g., userName, totalAmount)
-        For loop indices or short-term variables, use concise names like i, j, temp, index
-        Avoid single-letter variable names except in small, local scopes (e.g., i, j, k in loops)
-* Constants:
-        Use UPPER_SNAKE_CASE for constants (e.g., MAX_SIZE, PI_VALUE)
+* The class name should clearly describe the purpose of the class
+* Functions/Methods: Use camelCase for function and method names (e.g., calculateTotal(), getData())
+* Variables: Use camelCase for variable names (e.g., userName, totalAmount)
+* For loop indices or short-term variables, use concise names like i, j, temp, index
+* Avoid single-letter variable names except in small, local scopes (e.g., i, j, k in loops)
+* Constants: Use UPPER_SNAKE_CASE for constants (e.g., MAX_SIZE, PI_VALUE)
+* Member Variables (class members): Use _ as a suffix (e.g., totalAmount_, userName_)
 
-* Member Variables (class members):
-        Use _ as a suffix (e.g., totalAmount_, userName_)
-
-**Enumerations**
-        Use PascalCase for enum names (e.g., ColorType, DirectionType)
-        Use UPPER_SNAKE_CASE for the enum values (e.g., RED, GREEN, UP, DOWN)
+* Enumerations: Use PascalCase for enum names (e.g., ColorType, DirectionType)
+* Use UPPER_SNAKE_CASE for the enum values (e.g., RED, GREEN, UP, DOWN)
 
 # **Files**
 * Use lowercase with underscores to separate words (e.g., my_class.cpp, person_manager.h)
